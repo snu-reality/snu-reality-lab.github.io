@@ -992,7 +992,7 @@
           <td>12/1</td><td>Lecture&nbsp;24</td><td><strong>Course review</strong></td><td></td><td class="col-readings"></td>
         </tr>
         <tr>
-          <td>12/3</td><td>Lecture&nbsp;25</td><td><strong>Guest lecture</strong><br>Dr. Wanhee Lee (Tesla), on self-supervised learning</td><td></td><td class="col-readings"></td>
+          <td>12/3</td><td>Lecture&nbsp;25</td><td><strong>Guest lecture</strong><br>Dr. Wanhee Lee (Tesla)<br><a class="abs-link" href="#" data-abs="abs-wanhee">Self-supervised Learning in Computer Vision</a></td><td></td><td class="col-readings"></td>
         </tr>
 
                 <tr>
@@ -1994,6 +1994,27 @@
     window.addEventListener('resize', function () { resize(); wake(); });
   })();
   </script>
+
+  <div class="modal-overlay" id="abs-wanhee" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="abs-wanhee-title">
+      <button class="modal-close" type="button" aria-label="Close">&times;</button>
+      <h3 id="abs-wanhee-title">Self-supervised Learning in Computer Vision</h3>
+      <p class="modal-speaker">Dr. Wanhee Lee (Tesla) &middot; December&nbsp;3, 2026</p>
+      <p>Progress in modern AI has been driven by scale, as larger models trained on more data
+        generalize better and show emergent abilities. This lecture revisits the lessons that led to
+        the scaling era and looks at self-supervised learning as the way to scale computer vision
+        beyond labeled data. We begin with the &ldquo;bitter lesson&rdquo;, the observation that general
+        methods that scale with compute have repeatedly outperformed approaches built on human
+        knowledge. We then review the scaling laws from large language models, the finding that
+        performance improves predictably with model size, data and compute, which underlies the
+        current progress in LLMs. Next, we ask how computer vision can obtain a training signal that
+        scales without labels, covering the main families of self-supervised methods, including MAE,
+        DINO and JEPA. Finally, we briefly discuss compute efficiency, including how to estimate the
+        cost of training a model and how to tell whether the hardware is being used well. We hope this
+        lecture gives students a preview of what industry research on large-scale vision models looks
+        like.</p>
+    </div>
+  </div>
 
   <div class="modal-overlay" id="abs-sungyoon" hidden>
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="abs-sungyoon-title">
