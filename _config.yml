@@ -1,0 +1,3 @@
+# GitHub Pages builds this site with Jekyll, which skips names starting with "~".
+include:
+  - "~suyeon"
